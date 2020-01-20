@@ -19,6 +19,4 @@ The following projects are the possible solutions to the modern day agricultural
 # 1) Weed Destruction Bot
    Due to the harmful effects of herbicides, a bot which destroys the weed was constructed. It detects and classifies vision using perception vision system. it also connects information about soil samples and health.It classifies information about the plant using near infra red. Then it chooses whether to destroy the plant by chemical, mechanical or thermal methods.
 
-![](https://github.com/01fe19bcs086/team3.1/blob/master/Screenshot%20(41).png)
-
 
