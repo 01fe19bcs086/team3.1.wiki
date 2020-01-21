@@ -31,3 +31,11 @@ _2) Compost Dispenser_
 * Thus this helps the farmers to dispense the machine
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSUYsb-p49hHTdJs_VCzZLkLLfwVVdazEo156Gztz8wnYemgd41)
+
+# 3) Broadcasting
+* Broadcasting is the process of random scattering of seed on the surface of seedbeds. 
+* This Mechanical broadcasters are used for large-scale work. 
+* This machine scatters the seeds on the surface of the seedbed at controlled rates.
+* For detailed explanations refer reference [c]  
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Spreader_AF.jpg/330px-Spreader_AF.jpg)
