@@ -18,7 +18,8 @@ The following projects are the possible solutions to the modern day agricultural
 __# 1) Automated seed sowing machine:__
 * This project was carried out by B.Annapurna, B.Anusha, S.V.S. Prasad, B.Somanaidu
 * This Agri bot contains micro controllers, sensors, motor driving circuit, sowing mechanism and motors.
-* IR sensor module is used to count the number of rotations of the wheel. from this count of rotations after a specific cover of distance it will send signals to the micro controller. 
+* IR sensor module is used to count the number of rotations of the wheel. from this count of rotations after a specific 
+  cover of distance it will send signals to the micro controller. 
 * Then the micro controller activates the seed sowing mechanism and it sows the seed.
 
 ![](https://www.google.com/search?q=ploughing+realted+robotics+projects&oq=pl&aqs=chrome.1.69i59l2j35i39j69i61l2.3014j0j7&client=ms-android-samsung-ga-rev1&sourceid=chrome-mobile&ie=UTF-8)
@@ -39,3 +40,9 @@ _2) Compost Dispenser_
 * For detailed explanations refer reference [c]  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Spreader_AF.jpg/330px-Spreader_AF.jpg)
+
+# 4) Dibbling machine:
+* The dibbling machine works the best on Wet soil, thus the ground is made wet using the water dispenser or pouring i 
+  manually.This will allow the sides of the hole to become more compact and smooth.
+* When the dibber is pushed inside from the machine it allows an easier time when planting the seeds. The correct depth is 
+  measured using the already fit scale and sensors.
