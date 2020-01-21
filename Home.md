@@ -22,7 +22,7 @@ __# 1) Automated seed sowing machine:__
   cover of distance it will send signals to the micro controller. 
 * Then the micro controller activates the seed sowing mechanism and it sows the seed.
 
-![](https://www.google.com/search?q=ploughing+realted+robotics+projects&oq=pl&aqs=chrome.1.69i59l2j35i39j69i61l2.3014j0j7&client=ms-android-samsung-ga-rev1&sourceid=chrome-mobile&ie=UTF-8)
+https://gallery.autodesk.com/fusion360/projects/automatic-seed-sowing-machine
 
 _2) Compost Dispenser_
 * A dispenser is facing towards the compost bin, when activated its contents go into the compost bin according to 
