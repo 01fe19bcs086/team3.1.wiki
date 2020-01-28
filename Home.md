@@ -1,4 +1,6 @@
-**# Brief Introduction**
+# _**1.1 Pertinent Information**_
+
+##  Brief Introduction
 
 
  Agriculture plays a pivotal role in the growth of any state. This primary sector of the economy contributes a significant amount to the Gross Domestic Product (GDP). It provides raw materials to many industries which form the backbone of the nation. India, primarily an agrarian country, has a bulk of the working population engaged in agricultural activities.
